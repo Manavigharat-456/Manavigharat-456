@@ -50,30 +50,46 @@
 ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
 
 
+
 ## 🚀 My Projects
 
-### 🛒 PredictCart – Customer Spending Prediction
-A Machine Learning application that predicts customer spending.
+### 🔧 1. FixMate – Service Provider Web Application
+A web application designed to help users find and book home services.
 
-🔗 [View Repository](https://github.com/Manavigharart-456/PREDICTCART_REPO)
+- Includes service selection and booking functionality.
+- Developed using PHP, HTML, CSS, JavaScript and MySQL.
 
-### 🤖 NeuralGPT – AI-Powered Chat Application
+🔗 [View Repository](ADD_FIXMATE_LINK)
+
+### 🤖 2. NeuralGPT – AI-Powered Chat Application
 An AI-powered chatbot with chat history, study tools and knowledge graph features.
 
-🔗 [View Repository](https://github.com/YOUR_USERNAME/NEURALGPT_REPO)
+- Built using Python, Streamlit, Ollama and ChromaDB.
 
-### 🔧 FixMate – Service Provider Web Application
-A web application for booking home services.
+🔗 [View Repository](https://github.com/Manavigharat-456/NEURALGPT)
 
-🔗 [View Repository](https://github.com/YOUR_USERNAME/FIXMATE_REPO)
+### 💰 3. SpendSmart AI – Smart Expense Tracking
+An application focused on expense tracking and spending analysis.
 
-### 🌧️ Rainwater Harvesting
+🔗 [View Repository](https://github.com/Manavigharat-456/SpendSmart-AI)
+
+### 🛒 4. PredictCart – Customer Spending Prediction
+A Machine Learning application that predicts customer spending.
+
+- Implements and compares different ML algorithms.
+- Built using Python and Streamlit.
+
+🔗 [View Repository](https://github.com/Manavigharat-456/predictCart)
+
+### 🌧️ 5. Rainwater Harvesting
 A project focused on rainwater collection and water conservation.
 
-🔗 [View Repository](https://github.com/YOUR_USERNAME/RAINWATER_REPO)
-
+🔗 [View Repository](ADD_RAINWATER_LINK)
 
 ---
+
+⭐ More projects coming soon!
+
 
 ## 📊 GitHub Stats
 
