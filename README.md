@@ -59,19 +59,28 @@ A web application designed to help users find and book home services.
 - Includes service selection and booking functionality.
 - Developed using PHP, HTML, CSS, JavaScript and MySQL.
 
-🔗 [View Repository](https://github.com/Manavigharat-456/home-service-app?utm)
+🔗 [View Repository](https://github.com/Manavigharat-456/FixMate-Home-Service-App)
 
 ### 🤖 2. NeuralGPT – AI-Powered Chat Application
-An AI-powered chatbot with chat history, study tools and knowledge graph features.
+An AI-powered study assistant that provides intelligent conversations, chat history, and interactive study tools to support learning.
 
+- Supports document-based knowledge retrieval and knowledge graph features.
 - Built using Python, Streamlit, Ollama and ChromaDB.
+- Designed to provide a personalized and interactive AI learning experience.
 
-🔗 [View Repository](https://github.com/Manavigharat-456/NEURALGPT)
+
+🔗 [View Repository](https://github.com/AmmarChilwan/NEURALGPT)
 
 ### 💰 3. SpendSmart AI – Smart Expense Tracking
-An application focused on expense tracking and spending analysis.
+An AI-powered personal finance application designed to track daily income and expenses, monitor spending habits, and manage budgets effectively.
 
-🔗 [View Repository](https://github.com/Manavigharat-456/SpendSmart-AI)
+Provides expense tracking, budget management and savings goal features.
+
+Includes interactive dashboards and charts for financial insights.
+
+Built using Python, Flask, SQLite and Chart.js.
+
+🔗 [View Repository](https://github.com/AmmarChilwan/SpendSmart-AI)
 
 ### 🛒 4. PredictCart – Customer Spending Prediction
 A Machine Learning application that predicts customer spending.
@@ -82,7 +91,14 @@ A Machine Learning application that predicts customer spending.
 🔗 [View Repository](https://github.com/Manavigharat-456/predictCart)
 
 ### 🌧️ 5. Rainwater Harvesting
-A project focused on rainwater collection and water conservation.
+A GIS-based project that identifies suitable locations for rainwater harvesting and groundwater recharge in Raigad district.
+
+Uses rainfall, soil, slope, and land-use data for suitability analysis.
+
+Applies weighted overlay analysis using QGIS.
+
+Supports sustainable water resource management.
+
 🔗 [View Repository](https://github.com/Manavigharat-456/Raigad-Rainwater-Harvesting-GIS)
 
 ---
