@@ -59,7 +59,7 @@ A web application designed to help users find and book home services.
 - Includes service selection and booking functionality.
 - Developed using PHP, HTML, CSS, JavaScript and MySQL.
 
-🔗 [View Repository](ADD_FIXMATE_LINK)
+🔗 [View Repository](https://github.com/Manavigharat-456/home-service-app?utm)
 
 ### 🤖 2. NeuralGPT – AI-Powered Chat Application
 An AI-powered chatbot with chat history, study tools and knowledge graph features.
@@ -83,8 +83,7 @@ A Machine Learning application that predicts customer spending.
 
 ### 🌧️ 5. Rainwater Harvesting
 A project focused on rainwater collection and water conservation.
-
-🔗 [View Repository](ADD_RAINWATER_LINK)
+🔗 [View Repository](https://github.com/Manavigharat-456/Raigad-Rainwater-Harvesting-GIS)
 
 ---
 
